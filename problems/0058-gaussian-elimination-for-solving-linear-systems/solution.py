@@ -34,18 +34,23 @@ def gaussian_elimination(A: torch.Tensor, b: torch.Tensor) -> torch.Tensor:
     if rank<m:
         raise ValueError("Singular matrix: no unique solution")
 
-    out_list = []
+    out = torch.zeros(m,dtype=mat.dtype,device = mat.device)
     for row in range(rank-1,-1,-1):
-        b = mat[row,n-1]
-        sum_ = 0
-        if row+1<n:
-            sum_ = torch.sum(mat[row,row+1:n-1])
-        b = b - sum_   
-        a = mat[row,row]
-        factor = b/a
-        out_list.append(factor)
-        mat[:row,row] = mat[:row,row]*factor
-    out_list.reverse()
-    out = torch.as_tensor(out_list,dtype=torch.float64,device=A.device)
+        sum_ = mat[row,row+1:m] @ out[row+1:]
+        out[row] = (mat[row,n-1] - sum_)/mat[row,row]
+
+    # out_list = []
+    # for row in range(rank-1,-1,-1):
+    #     b = mat[row,n-1]
+    #     sum_ = 0
+    #     if row+1<n:
+    #         sum_ = torch.sum(mat[row,row+1:n-1])
+    #     b = b - sum_   
+    #     a = mat[row,row]
+    #     factor = b/a
+    #     out_list.append(factor)
+    #     mat[:row,row] = mat[:row,row]*factor
+    # out_list.reverse()
+    # out = torch.as_tensor(out_list,dtype=torch.float64,device=A.device)
     
     return out
