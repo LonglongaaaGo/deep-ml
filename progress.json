@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:14:09.420Z",
+  "generated_at": "2026-11-29T19:26:30.258Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -532,6 +532,19 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-11-29T19:14:08.505Z",
       "last_pushed_at": "2026-11-29T19:14:08.505Z"
+    },
+    "problem:215": {
+      "kind": "problem",
+      "id": "215",
+      "title": "Partial Derivatives of Multivariable Functions",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/215",
+      "path": "problems/0215-partial-derivatives-of-multivariable-functions",
+      "first_solved_at": "2026-11-29T19:26:29.632Z",
+      "last_pushed_at": "2026-11-29T19:26:29.632Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }
