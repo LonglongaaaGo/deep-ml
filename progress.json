@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:44:48.913Z",
+  "generated_at": "2026-11-29T16:09:58.936Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -499,6 +499,17 @@
       "path": "math/0035-matrix-calculus-identities",
       "first_solved_at": "2026-11-29T01:44:48.275Z",
       "last_pushed_at": "2026-11-29T01:44:48.275Z"
+    },
+    "math:3": {
+      "kind": "math",
+      "id": "3",
+      "title": "Neural Network Derivatives",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/3",
+      "path": "math/0003-neural-network-derivatives",
+      "first_solved_at": "2026-11-29T16:09:58.274Z",
+      "last_pushed_at": "2026-11-29T16:09:58.274Z"
     }
   }
 }
