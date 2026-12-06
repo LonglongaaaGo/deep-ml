@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:43:28.505Z",
+  "generated_at": "2026-12-06T19:59:20.151Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -597,6 +597,19 @@
       "last_pushed_at": "2026-12-06T18:43:27.627Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:220": {
+      "kind": "problem",
+      "id": "220",
+      "title": "Derivative of Cross-Entropy Loss w.r.t. Logits",
+      "difficulty": "medium",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/220",
+      "path": "problems/0220-derivative-of-cross-entropy-loss-w-r-t-logits",
+      "first_solved_at": "2026-12-06T19:59:19.434Z",
+      "last_pushed_at": "2026-12-06T19:59:19.434Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
