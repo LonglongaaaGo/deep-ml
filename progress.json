@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:10:02.117Z",
+  "generated_at": "2026-12-13T23:10:26.647Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -716,9 +716,9 @@
       "url": "https://www.deep-ml.com/problems/336",
       "path": "problems/0336-compute-posterior-probability-using-bayes-theorem",
       "first_solved_at": "2026-12-13T23:10:01.349Z",
-      "last_pushed_at": "2026-12-13T23:10:01.349Z",
+      "last_pushed_at": "2026-12-13T23:10:25.885Z",
       "language": "python",
-      "lines": 26
+      "lines": 27
     }
   }
 }

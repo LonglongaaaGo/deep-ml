@@ -16,6 +16,7 @@ def bayes_theorem(priors: list[float], likelihoods: list[float]) -> list[float]:
         denomaitor+=prior*like
         numerators.append(prior*like)
 
+    if denomaitor ==0: return 0.0
     out = [i/denomaitor for i in numerators]
 
     return out
