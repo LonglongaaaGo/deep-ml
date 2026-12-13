@@ -13,8 +13,10 @@ def binomial_probability(n: int, k: int, p: float) -> float:
         Probability of k successes
     """
     # Your code here
+    if k<0 or k>n: return 0.0
+
     c_n_k = math.comb(n,k)
-    out = c_n_k * math.pow(p,k) * math.pow(1-p,n-k)
+    out = float(c_n_k * p**k * ((1-p)**(n-k)))
     
     return out
         
