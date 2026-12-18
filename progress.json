@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:47:41.134Z",
+  "generated_at": "2026-12-18T01:11:23.580Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -771,6 +771,17 @@
       "last_pushed_at": "2026-12-15T21:47:40.218Z",
       "language": "python",
       "lines": 42
+    },
+    "math:36": {
+      "kind": "math",
+      "id": "36",
+      "title": "Multivariate Gaussians",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/36",
+      "path": "math/0036-multivariate-gaussians",
+      "first_solved_at": "2026-12-18T01:11:22.787Z",
+      "last_pushed_at": "2026-12-18T01:11:22.787Z"
     }
   }
 }
