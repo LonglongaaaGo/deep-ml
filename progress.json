@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:38:26.552Z",
+  "generated_at": "2026-12-19T18:59:35.920Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -852,6 +852,17 @@
       "path": "math/0015-matrix-decompositions-lu-and-qr",
       "first_solved_at": "2026-12-19T16:38:25.881Z",
       "last_pushed_at": "2026-12-19T16:38:25.881Z"
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2026-12-19T18:59:32.645Z",
+      "last_pushed_at": "2026-12-19T18:59:32.645Z"
     }
   }
 }
