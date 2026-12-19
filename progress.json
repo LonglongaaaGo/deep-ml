@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:11:23.580Z",
+  "generated_at": "2026-12-19T01:25:14.881Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -782,6 +782,19 @@
       "path": "math/0036-multivariate-gaussians",
       "first_solved_at": "2026-12-18T01:11:22.787Z",
       "last_pushed_at": "2026-12-18T01:11:22.787Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-19T01:25:13.462Z",
+      "last_pushed_at": "2026-12-19T01:25:13.462Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
