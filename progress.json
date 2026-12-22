@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:55:27.060Z",
+  "generated_at": "2026-12-22T01:56:02.829Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -899,9 +899,9 @@
       "url": "https://www.deep-ml.com/problems/201",
       "path": "problems/0201-qr-decomposition",
       "first_solved_at": "2026-12-22T01:40:55.812Z",
-      "last_pushed_at": "2026-12-22T01:55:26.109Z",
+      "last_pushed_at": "2026-12-22T01:56:02.143Z",
       "language": "python",
-      "lines": 41
+      "lines": 37
     }
   }
 }
