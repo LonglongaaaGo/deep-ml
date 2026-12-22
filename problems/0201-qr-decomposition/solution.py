@@ -13,16 +13,18 @@ def qr_decomposition(A: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:
     m,n = A.shape
     Q = torch.zeros((m,n),dtype=A.dtype,device =A.device)
     R = torch.zeros((n,n),dtype=A.dtype,device =A.device)
-    for i in range(n):
-        v = A[:,i].clone()
-        if i == 0:
+    for j in range(n):
+        v = A[:,j].clone()
+        if j == 0:
             v_norm = torch.linalg.vector_norm(v)
         else:
-            R[i-1,i] = Q[:,i-1].T @ v
-            v = v.clone() - R[i-1,i]* Q[:,i-1]
+    
+            for i in range(j):
+                R[i,j] = Q[:,i].T @ v
+                v = v.clone() - R[i,j]* Q[:,i]
             v_norm = torch.linalg.vector_norm(v)
-        R[i,i] = v_norm
-        Q[:,i] = v/v_norm
+        R[j,j] = v_norm
+        Q[:,j] = v/v_norm
 
     return Q,R
 
