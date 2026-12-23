@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:48:34.762Z",
+  "generated_at": "2026-12-23T03:49:08.993Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -912,7 +912,7 @@
       "url": "https://www.deep-ml.com/problems/333",
       "path": "problems/0333-lu-decomposition-of-a-square-matrix",
       "first_solved_at": "2026-12-23T03:38:19.015Z",
-      "last_pushed_at": "2026-12-23T03:48:34.108Z",
+      "last_pushed_at": "2026-12-23T03:49:08.304Z",
       "language": "python",
       "lines": 28
     }

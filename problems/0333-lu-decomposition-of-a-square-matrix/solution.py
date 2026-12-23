@@ -21,7 +21,7 @@ def lu_decomposition(A) -> tuple:
         for j in range(i,n):
             U[i,j] = A[i,j] - L[i,:i] @ U[:i,j]
         for j in range(i+1,n):
-            L[j,i] = 1/U[i,i]*(A[j,i] - L[j,:i]@U[:i,i])
+            L[j,i] = (A[j,i] - L[j,:i]@U[:i,i])/U[i,i]
 
     return L,U
 
