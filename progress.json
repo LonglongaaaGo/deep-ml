@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:41:42.812Z",
+  "generated_at": "2026-12-25T14:46:42.767Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -938,9 +938,9 @@
       "url": "https://www.deep-ml.com/problems/218",
       "path": "problems/0218-compute-the-hessian-matrix",
       "first_solved_at": "2026-12-25T14:38:27.588Z",
-      "last_pushed_at": "2026-12-25T14:41:42.193Z",
+      "last_pushed_at": "2026-12-25T14:46:42.184Z",
       "language": "python",
-      "lines": 60
+      "lines": 71
     }
   }
 }

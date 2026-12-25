@@ -13,7 +13,7 @@ def compute_hessian(f: Callable[[torch.Tensor], torch.Tensor], point: torch.Tens
         The Hessian matrix as a tensor
     """
     # Your code here - use torch.autograd.functional.hessian or manual double backward
-    
+    # method 1
     # n = point.shape[0]
     # H = torch.zeros((n,n),dtype = torch.float64)
     
@@ -45,12 +45,23 @@ def compute_hessian(f: Callable[[torch.Tensor], torch.Tensor], point: torch.Tens
 
     #             H[i,j] = (f(x+p1) - 2*f(x) + f(x+p3))/(eps**2)
 
-    
     # return H
 
+    # method 2
+    # return torch.autograd.functional.hessian(f,point)
 
-    return torch.autograd.functional.hessian(f,point)
+    # method 3
+    x = point.detach().clone().requires_grad_(True)
+    y = f(x)
 
+    grad1 = torch.autograd.grad(y,x,create_graph= True)[0]
+    n = x.shape[0]
+    H = torch.zeros((n,n), dtype = x.dtype,device = x.device)   
+
+    for i  in range(n):
+        grad2 = torch.autograd.grad(grad1[i],x, retain_graph=(i<n-1))[0]
+        H[i] = grad2
+    return H
 
 
 
