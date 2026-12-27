@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:30:56.684Z",
+  "generated_at": "2026-12-27T20:30:32.555Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -976,6 +976,17 @@
       "path": "math/0025-kl-divergence",
       "first_solved_at": "2026-12-27T14:30:55.853Z",
       "last_pushed_at": "2026-12-27T14:30:55.853Z"
+    },
+    "math:26": {
+      "kind": "math",
+      "id": "26",
+      "title": "Maximum Likelihood and MAP",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/26",
+      "path": "math/0026-maximum-likelihood-and-map",
+      "first_solved_at": "2026-12-27T20:30:31.924Z",
+      "last_pushed_at": "2026-12-27T20:30:31.924Z"
     }
   }
 }
