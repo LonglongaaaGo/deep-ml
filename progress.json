@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:35:52.061Z",
+  "generated_at": "2026-12-29T19:16:12.075Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -1009,6 +1009,19 @@
       "path": "problems/0205-entropy-cross-entropy",
       "first_solved_at": "2026-12-29T18:35:47.656Z",
       "last_pushed_at": "2026-12-29T18:35:47.656Z",
+      "language": "python",
+      "lines": 29
+    },
+    "problem:56": {
+      "kind": "problem",
+      "id": "56",
+      "title": "KL Divergence Between Two Normal Distributions",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/56",
+      "path": "problems/0056-kl-divergence-between-two-normal-distributions",
+      "first_solved_at": "2026-12-29T19:16:11.307Z",
+      "last_pushed_at": "2026-12-29T19:16:11.307Z",
       "language": "python",
       "lines": 29
     }
