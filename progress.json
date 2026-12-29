@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:39:40.885Z",
+  "generated_at": "2026-12-29T18:35:52.061Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -998,6 +998,19 @@
       "path": "math/0038-log-likelihood-gradients",
       "first_solved_at": "2026-12-28T20:39:40.219Z",
       "last_pushed_at": "2026-12-28T20:39:40.219Z"
+    },
+    "problem:205": {
+      "kind": "problem",
+      "id": "205",
+      "title": "Entropy & Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Information Theory",
+      "url": "https://www.deep-ml.com/problems/205",
+      "path": "problems/0205-entropy-cross-entropy",
+      "first_solved_at": "2026-12-29T18:35:47.656Z",
+      "last_pushed_at": "2026-12-29T18:35:47.656Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }
